@@ -1,0 +1,6 @@
+{
+  "name": "Космический код — ATFAL",
+  "description": "Браузерная геометрическая космическая игра «Космический код» для ATFAL: управление кораблём стрелками или WASD, сбор звёзд и уклонение от астероидов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
